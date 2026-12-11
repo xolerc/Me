@@ -2,7 +2,7 @@
 Developer: Xoleric
 Contact: https://t.me/Wxoleric
 Instagram: https://www.instagram.com/bonaparteuz/
-Site: https://xolerc.github.io/mydrime/
+Site: https://xoleric.eu.org/
 
 /* SITE */
 Portfolio of Xoleric — frontend developer from Uzbekistan.
