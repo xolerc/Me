@@ -59,6 +59,24 @@
     });
   }
 
+  function enhanceButtons() {
+    if (!fine || reduce) return;
+    document.querySelectorAll('.btn').forEach(function(button) {
+      if (button.dataset.pmButtonReady) return;
+      button.dataset.pmButtonReady = '1';
+      button.addEventListener('pointermove', function(e) {
+        if (e.pointerType !== 'mouse') return;
+        var r = button.getBoundingClientRect();
+        button.style.setProperty('--pm-x', ((e.clientX-r.left)/Math.max(r.width,1)*100).toFixed(1)+'%');
+        button.style.setProperty('--pm-y', ((e.clientY-r.top)/Math.max(r.height,1)*100).toFixed(1)+'%');
+      }, {passive:true});
+      button.addEventListener('pointerleave', function() {
+        button.style.setProperty('--pm-x','50%');
+        button.style.setProperty('--pm-y','50%');
+      }, {passive:true});
+    });
+  }
+
   function revealElements() {
     var selectors = '.about-content, .section-head, .cube-stage, .contact-box, .site-footer .footer-nav, .site-footer .footer-social';
     var nodes = document.querySelectorAll(selectors);
@@ -83,6 +101,7 @@
   function init() {
     addGlow();
     enhanceCards();
+    enhanceButtons();
     revealElements();
     var grid=document.getElementById('projectsGrid');
     if (grid && window.MutationObserver) {
