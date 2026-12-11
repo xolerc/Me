@@ -3,6 +3,11 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <script>
+    window.__startAgentCursors = function () {
+      if (window.AgentCursors) window.AgentCursors.start();
+    };
+  </script>
   <meta name="theme-color" content="#05070c">
   <meta name="color-scheme" content="dark">
   <title>Xoleric — Frontend Dasturchi | Rasmiy Portfolio</title>
@@ -78,7 +83,7 @@
        Haqiqiy ID'lar olingach shu yerga qayta qo'shish kerak. -->
 
   <link rel="stylesheet" href="css/styles.css?v=20261206-fix">
-  <link rel="stylesheet" href="css/pro-max.css?v=20261211-visual4">
+  <link rel="stylesheet" href="css/pro-max.css?v=20261211-visual6">
   <!-- MY CUBE — ES module importmap (three@0.160) -->
   <script type="importmap">
   {
@@ -233,6 +238,7 @@
         if (h) h.classList.add('visible');
         var v = document.getElementById('vignette');
         if (v) v.classList.add('visible');
+        if (window.__startAgentCursors) window.__startAgentCursors();
       };
       if (window.addEventListener) {
         window.addEventListener('load', function () { setTimeout(hide, 4000); });
@@ -253,10 +259,11 @@
   </dialog>
 
   <script src="js/webgl-bg.js?v=20261025-monoblack"></script>
+  <script src="js/agent-cursors.js?v=20261211-visual6"></script>
   <script src="js/app.js?v=20261012-opt"></script>
   <script src="js/lightbox.js?v=20261122-lb2"></script>
   <!-- MY CUBE — to'liq kub fayli (mydrime WebGL fonida) -->
   <script type="module" src="js/cube.js?v=20261125-sharp2"></script>
-  <script src="js/pro-max.js?v=20261211-visual4" defer></script>
+  <script src="js/pro-max.js?v=20261211-visual6" defer></script>
 </body>
 </html>

@@ -175,6 +175,7 @@
       loaded = true;
       window.__xolericLoaded = true; /* tells the inline failsafe we're alive */
       loaderEl.classList.add('hidden');
+      if (window.__startAgentCursors) window.__startAgentCursors();
       initMainScene();
     }, hideWait);
   }
