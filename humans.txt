@@ -1,0 +1,9 @@
+/* TEAM */
+Developer: Xoleric
+Contact: https://t.me/Wxoleric
+Instagram: https://www.instagram.com/bonaparteuz/
+Site: https://xolerc.github.io/mydrime/
+
+/* SITE */
+Portfolio of Xoleric — frontend developer from Uzbekistan.
+Stack: HTML, CSS, JavaScript, React, WebGL.
