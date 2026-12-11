@@ -177,7 +177,6 @@
     if (supportsDialog) dlg.showModal();
     else dlg.setAttribute('open', '');   // eski brauzer / mobil WebView fallback
     document.documentElement.classList.add('lb-lock');
-    try { document.body.setAttribute('data-swim', 'off'); } catch (e) {}
 
     rv.cur = 0; rv.target = 0;
     rv.tx = rv.cx = 0.5;
@@ -195,7 +194,6 @@
     if (supportsDialog) { try { dlg.close(); } catch (e) {} }
     else dlg.removeAttribute('open');
     document.documentElement.classList.remove('lb-lock');
-    try { document.body.removeAttribute('data-swim'); } catch (e) {}
     stopStars();
     rv.target = 0;
     rv.cur = 0;

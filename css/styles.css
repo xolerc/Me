@@ -1205,19 +1205,6 @@ body.ee-mode .hero-art .layer-bg { filter: hue-rotate(180deg) saturate(1.5); }
   .hero-name { line-height: 0.92; }
 }
 
-/* ─────────── MATN SUZISHI (text-swim.js) ───────────
-   Har bir harf alohida inline-block span — kursor yaqinlashsa suzadi,
-   uzoqlashsa joyiga qaytadi. Layoutga ta'sir yo'q (faqat transform). */
-.sw-w { display: inline-block; white-space: nowrap; }
-.sw-c {
-  display: inline-block;
-  transform-origin: 50% 62%;
-  backface-visibility: hidden;
-}
-@media (prefers-reduced-motion: reduce) {
-  .sw-c { display: inline; }
-}
-
 /* ─────────── PORTRAIT LIGHTBOX (QR uslubi) ───────────
    1 bosish → rasm markazda, atrofi blur; blur qismga bosish → yopiladi. */
 html.lb-lock, html.lb-lock body { overflow: hidden; }

@@ -46,8 +46,8 @@
           var y=(e.clientY-r.top)/Math.max(r.height,1);
           card.style.setProperty('--pm-x',(x*100).toFixed(1)+'%');
           card.style.setProperty('--pm-y',(y*100).toFixed(1)+'%');
-          card.style.setProperty('--pm-ry',((x-.5)*7).toFixed(2)+'deg');
-          card.style.setProperty('--pm-rx',((.5-y)*6).toFixed(2)+'deg');
+          card.style.setProperty('--pm-ry',((x-.5)*10).toFixed(2)+'deg');
+          card.style.setProperty('--pm-rx',((.5-y)*8).toFixed(2)+'deg');
           card.classList.add('pm-hover');
         }, {passive:true});
         card.addEventListener('pointerleave', function(){
